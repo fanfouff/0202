@@ -1,0 +1,17 @@
+export const Colors = {
+  skyBlue: "#93c5fd",
+  sakuraPink: "#f9a8d4",
+  latteBrown: "#8b7355",
+  lavender: "#c4b5fd",
+  mintGreen: "#86efac",
+  peachCream: "#fed7aa",
+  bgPrimary: "#fff5f9",
+  bgCard: "rgba(255, 255, 255, 0.65)",
+  textPrimary: "#374151",
+  textSecondary: "#9ca3af",
+  textOnDark: "#ffffff",
+  success: "#4ade80",
+  warning: "#fbbf24",
+  danger: "#f87171",
+  glassBorder: "rgba(255, 255, 255, 0.35)",
+} as const;
